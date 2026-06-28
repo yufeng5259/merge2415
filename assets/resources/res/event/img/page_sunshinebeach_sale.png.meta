@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "f003ffb1-becc-46cd-9779-d531f3da803c",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 128,
+  "height": 233,
+  "platformSettings": {},
+  "subMetas": {
+    "page_sunshinebeach_sale": {
+      "ver": "1.0.6",
+      "uuid": "a13c3a4c-5c33-4f8d-9898-cdb8021ac547",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "f003ffb1-becc-46cd-9779-d531f3da803c",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 128,
+      "height": 233,
+      "rawWidth": 128,
+      "rawHeight": 233,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "9830baf0-55dd-4539-872b-9a5f8f547acf",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 566,
+  "height": 566,
+  "platformSettings": {},
+  "subMetas": {
+    "car_light": {
+      "ver": "1.0.6",
+      "uuid": "238b2f45-877c-414c-99ed-22e6df4e0241",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "9830baf0-55dd-4539-872b-9a5f8f547acf",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -5.5,
+      "offsetY": -4,
+      "trimX": 19,
+      "trimY": 17,
+      "width": 517,
+      "height": 540,
+      "rawWidth": 566,
+      "rawHeight": 566,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "attackHammer",
+  "_objFlags": 0,
+  "_rawFiles": null,
+  "_duration": 0.7166666666666667,
+  "sample": 60,
+  "speed": 1,
+  "wrapMode": "2",
+  "curveData": {
+    "paths": {
+      "sp": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": -0.016666666666666666,
+                "value": {
+                  "__uuid__": "cb025d12-b9b1-445c-895b-75b86371dbd2"
+                }
+              },
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "74a695ad-b5f6-49f0-8a14-43cb3d6f5af8"
+                }
+              },
+              {
+                "frame": 0.11666666666666667,
+                "value": {
+                  "__uuid__": "89230292-39dc-4459-b4d0-db2a3d72a8c0"
+                }
+              },
+              {
+                "frame": 0.23333333333333334,
+                "value": {
+                  "__uuid__": "57b9655f-b774-4ed8-a15e-6208a90da5be"
+                }
+              },
+              {
+                "frame": 0.35,
+                "value": {
+                  "__uuid__": "54841ebb-062a-4aa9-ba3a-230a4dfd94da"
+                }
+              },
+              {
+                "frame": 0.4666666666666667,
+                "value": {
+                  "__uuid__": "499df75d-7c5c-4a0a-8e81-218017a984a7"
+                }
+              },
+              {
+                "frame": 0.5833333333333334,
+                "value": {
+                  "__uuid__": "cb025d12-b9b1-445c-895b-75b86371dbd2"
+                }
+              },
+              {
+                "frame": 0.7,
+                "value": {
+                  "__uuid__": "74a695ad-b5f6-49f0-8a14-43cb3d6f5af8"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "events": []
+}

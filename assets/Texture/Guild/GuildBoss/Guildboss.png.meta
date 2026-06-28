@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "a3748be6-1b7d-46f7-9f79-1a09253f1cda",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 120,
+  "height": 91,
+  "platformSettings": {},
+  "subMetas": {
+    "Guildboss": {
+      "ver": "1.0.6",
+      "uuid": "74f13c87-39b2-4f08-b4ef-9f61e2601886",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "a3748be6-1b7d-46f7-9f79-1a09253f1cda",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -2.5,
+      "offsetY": -0.5,
+      "trimX": 9,
+      "trimY": 1,
+      "width": 97,
+      "height": 90,
+      "rawWidth": 120,
+      "rawHeight": 91,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

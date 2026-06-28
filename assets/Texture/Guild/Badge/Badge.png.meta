@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "4f43f96c-8b24-451f-9fac-c2451ba2e0ea",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 2048,
+  "height": 2048,
+  "platformSettings": {},
+  "subMetas": {
+    "Badge": {
+      "ver": "1.0.6",
+      "uuid": "9bd035a4-837c-4365-a5a1-89e6afea530a",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "4f43f96c-8b24-451f-9fac-c2451ba2e0ea",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -55,
+      "offsetY": 48,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 1934,
+      "height": 1948,
+      "rawWidth": 2048,
+      "rawHeight": 2048,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

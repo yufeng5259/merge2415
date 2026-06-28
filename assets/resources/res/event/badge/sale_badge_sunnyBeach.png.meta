@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "e6638524-66ea-4db2-9f13-88889f8182d1",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 139,
+  "height": 113,
+  "platformSettings": {},
+  "subMetas": {
+    "sale_badge_sunnyBeach": {
+      "ver": "1.0.6",
+      "uuid": "320a2aad-1479-4342-a2c4-33c51c74a98c",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "e6638524-66ea-4db2-9f13-88889f8182d1",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 135,
+      "height": 109,
+      "rawWidth": 139,
+      "rawHeight": 113,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "ver": "1.2.6",
+  "uuid": "06aa64f7-86e1-4e1d-881b-d9c0f440a88f",
+  "importer": "sprite-atlas",
+  "rawTextureUuid": "7945b934-a495-45cd-8df9-b485e6fcd0ad",
+  "size": {
+    "width": 64,
+    "height": 128
+  },
+  "type": "Texture Packer",
+  "subMetas": {
+    "1.png": {
+      "ver": "1.0.6",
+      "uuid": "2fb094df-ae32-4e85-ae0f-09d72a92e2b2",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "7945b934-a495-45cd-8df9-b485e6fcd0ad",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": true,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 64,
+      "width": 47,
+      "height": 49,
+      "rawWidth": 47,
+      "rawHeight": 49,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "spriteType": "normal",
+      "subMetas": {}
+    },
+    "2.png": {
+      "ver": "1.0.6",
+      "uuid": "fa80a134-b887-4d6d-b55b-43fd6e34a475",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "7945b934-a495-45cd-8df9-b485e6fcd0ad",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 60,
+      "height": 60,
+      "rawWidth": 62,
+      "rawHeight": 60,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "spriteType": "normal",
+      "subMetas": {}
+    }
+  }
+}

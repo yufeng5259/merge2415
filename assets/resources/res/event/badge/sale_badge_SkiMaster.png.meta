@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "eec93858-f275-4389-8983-7c5bf74320ce",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 136,
+  "height": 96,
+  "platformSettings": {},
+  "subMetas": {
+    "sale_badge_SkiMaster": {
+      "ver": "1.0.6",
+      "uuid": "0505d134-c110-40ac-8cd4-f75e2d455961",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "eec93858-f275-4389-8983-7c5bf74320ce",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 1,
+      "trimY": 1,
+      "width": 134,
+      "height": 94,
+      "rawWidth": 136,
+      "rawHeight": 96,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

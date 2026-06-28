@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "7ce1d0a9-01c4-46d2-bef2-0419c3f71a52",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 571,
+  "height": 767,
+  "platformSettings": {},
+  "subMetas": {
+    "mt_sj_jindu_di2": {
+      "ver": "1.0.6",
+      "uuid": "a665826e-b667-41fe-a8d5-207068faaf43",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "7ce1d0a9-01c4-46d2-bef2-0419c3f71a52",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 571,
+      "height": 767,
+      "rawWidth": 571,
+      "rawHeight": 767,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

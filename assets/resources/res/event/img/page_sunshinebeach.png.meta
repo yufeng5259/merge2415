@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "7e34da6d-849f-4995-a6f0-8a8863316afc",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 637,
+  "height": 1007,
+  "platformSettings": {},
+  "subMetas": {
+    "page_sunshinebeach": {
+      "ver": "1.0.6",
+      "uuid": "7568a6f0-d96f-4d8b-99fe-815a76f325f1",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "7e34da6d-849f-4995-a6f0-8a8863316afc",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 637,
+      "height": 1007,
+      "rawWidth": 637,
+      "rawHeight": 1007,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

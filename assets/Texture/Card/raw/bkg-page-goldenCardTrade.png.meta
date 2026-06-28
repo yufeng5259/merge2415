@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "0916457d-4526-4677-829e-886a933482a3",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 616,
+  "height": 750,
+  "platformSettings": {},
+  "subMetas": {
+    "bkg-page-goldenCardTrade": {
+      "ver": "1.0.6",
+      "uuid": "b5ead326-de5d-44d5-92ba-f5682f64895b",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "0916457d-4526-4677-829e-886a933482a3",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": -1,
+      "trimX": 3,
+      "trimY": 4,
+      "width": 611,
+      "height": 744,
+      "rawWidth": 616,
+      "rawHeight": 750,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

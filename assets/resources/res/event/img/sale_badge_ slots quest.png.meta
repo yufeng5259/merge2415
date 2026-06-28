@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "1d4e38ce-bf0d-437e-9a1b-0e35609966f2",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 152,
+  "height": 105,
+  "platformSettings": {},
+  "subMetas": {
+    "sale_badge_ slots quest": {
+      "ver": "1.0.6",
+      "uuid": "a0df4771-8156-4430-8aed-bbcf2fb6386f",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "1d4e38ce-bf0d-437e-9a1b-0e35609966f2",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 152,
+      "height": 105,
+      "rawWidth": 152,
+      "rawHeight": 105,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

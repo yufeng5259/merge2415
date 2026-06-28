@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "71292c8b-4fc4-4fa4-82d6-906e1203ed35",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 120,
+  "height": 110,
+  "platformSettings": {},
+  "subMetas": {
+    "sale_badge_halloween2": {
+      "ver": "1.0.6",
+      "uuid": "125f2fee-13d4-430d-a440-89675383f899",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "71292c8b-4fc4-4fa4-82d6-906e1203ed35",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 2,
+      "offsetY": -10,
+      "trimX": 4,
+      "trimY": 21,
+      "width": 116,
+      "height": 88,
+      "rawWidth": 120,
+      "rawHeight": 110,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

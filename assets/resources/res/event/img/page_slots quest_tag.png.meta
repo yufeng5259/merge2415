@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "737e11c6-dab0-4ffd-bcb1-180291751684",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 146,
+  "height": 146,
+  "platformSettings": {},
+  "subMetas": {
+    "page_slots quest_tag": {
+      "ver": "1.0.6",
+      "uuid": "20506857-ba2e-4828-a73e-da65d57130af",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "737e11c6-dab0-4ffd-bcb1-180291751684",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 146,
+      "height": 146,
+      "rawWidth": 146,
+      "rawHeight": 146,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

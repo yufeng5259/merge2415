@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "1cbfe565-1e6e-46e2-9859-fc83704485bc",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 632,
+  "height": 1028,
+  "platformSettings": {},
+  "subMetas": {
+    "page_womensday": {
+      "ver": "1.0.6",
+      "uuid": "cce17cd4-883e-4b45-8ee7-47539cadb3c5",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "1cbfe565-1e6e-46e2-9859-fc83704485bc",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -7,
+      "trimX": 1,
+      "trimY": 14,
+      "width": 630,
+      "height": 1014,
+      "rawWidth": 632,
+      "rawHeight": 1028,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

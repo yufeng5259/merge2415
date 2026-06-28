@@ -1,0 +1,16 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "muchui",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0,
+  "sample": 60,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "props": {
+      "angle": []
+    }
+  },
+  "events": []
+}

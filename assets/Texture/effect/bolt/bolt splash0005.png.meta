@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "c24c5ec8-968d-4074-b2d3-bc36cbd0a956",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 97,
+  "height": 81,
+  "platformSettings": {},
+  "subMetas": {
+    "bolt splash0005": {
+      "ver": "1.0.6",
+      "uuid": "dad70c9a-693a-4a24-b1c2-060ca9344f00",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "c24c5ec8-968d-4074-b2d3-bc36cbd0a956",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -1,
+      "trimX": 4,
+      "trimY": 4,
+      "width": 89,
+      "height": 75,
+      "rawWidth": 97,
+      "rawHeight": 81,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

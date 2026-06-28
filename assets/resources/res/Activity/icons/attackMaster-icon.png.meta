@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "9371baaf-320b-4411-9b5f-35b07413f8b9",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 431,
+  "height": 191,
+  "platformSettings": {},
+  "subMetas": {
+    "attackMaster-icon": {
+      "ver": "1.0.6",
+      "uuid": "92653ad1-29a4-430b-a421-6757039f390b",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "9371baaf-320b-4411-9b5f-35b07413f8b9",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 431,
+      "height": 191,
+      "rawWidth": 431,
+      "rawHeight": 191,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

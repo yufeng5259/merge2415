@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "3d662714-270f-4f22-99ed-1c7f4215e689",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 120,
+  "height": 110,
+  "platformSettings": {},
+  "subMetas": {
+    "NightRacing": {
+      "ver": "1.0.6",
+      "uuid": "90adb1fe-6f72-45a0-aab3-bdafc980e643",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "3d662714-270f-4f22-99ed-1c7f4215e689",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -8,
+      "trimX": 0,
+      "trimY": 16,
+      "width": 120,
+      "height": 94,
+      "rawWidth": 120,
+      "rawHeight": 110,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

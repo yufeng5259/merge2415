@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "bc825837-3f49-4789-bbcc-bc63c0e3a242",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 29,
+  "height": 56,
+  "platformSettings": {},
+  "subMetas": {
+    "symbol-soda-iconS-bkg": {
+      "ver": "1.0.6",
+      "uuid": "f6a852dd-96e3-454f-80d1-bc7c4244032a",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "bc825837-3f49-4789-bbcc-bc63c0e3a242",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 29,
+      "height": 56,
+      "rawWidth": 29,
+      "rawHeight": 56,
+      "borderTop": 12,
+      "borderBottom": 12,
+      "borderLeft": 12,
+      "borderRight": 12,
+      "subMetas": {}
+    }
+  }
+}

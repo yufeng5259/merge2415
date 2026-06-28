@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "3ffcba66-c951-4d57-a8dd-abc2d6080f14",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 503,
+  "height": 110,
+  "platformSettings": {},
+  "subMetas": {
+    "slots-bet-txtbkg": {
+      "ver": "1.0.6",
+      "uuid": "4f93336e-a72d-4841-9b3d-feeb6d3189e6",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "3ffcba66-c951-4d57-a8dd-abc2d6080f14",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 503,
+      "height": 110,
+      "rawWidth": 503,
+      "rawHeight": 110,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 142,
+      "borderRight": 142,
+      "subMetas": {}
+    }
+  }
+}

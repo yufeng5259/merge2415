@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "161fa7e6-f86e-433d-b342-854837eae8ab",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 584,
+  "height": 237,
+  "platformSettings": {},
+  "subMetas": {
+    "symbol-Basketball-title2": {
+      "ver": "1.0.6",
+      "uuid": "66dd49a9-3ebf-4a3b-b490-7569080a9fb1",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "161fa7e6-f86e-433d-b342-854837eae8ab",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": -6.5,
+      "trimX": 6,
+      "trimY": 13,
+      "width": 571,
+      "height": 224,
+      "rawWidth": 584,
+      "rawHeight": 237,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

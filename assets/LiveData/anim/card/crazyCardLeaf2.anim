@@ -1,0 +1,74 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "crazyCardLeaf2",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 4,
+  "sample": 60,
+  "speed": 1,
+  "wrapMode": "2",
+  "curveData": {
+    "paths": {
+      "yezi": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                21,
+                25
+              ]
+            },
+            {
+              "frame": 1.5,
+              "value": [
+                -34,
+                -76
+              ]
+            },
+            {
+              "frame": 3.0166666666666666,
+              "value": [
+                10,
+                -203
+              ]
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 1.5,
+              "value": 255
+            },
+            {
+              "frame": 3.0166666666666666,
+              "value": 0
+            },
+            {
+              "frame": 4,
+              "value": 0
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0,
+              "value": 11
+            },
+            {
+              "frame": 1.5,
+              "value": 4
+            },
+            {
+              "frame": 3.0166666666666666,
+              "value": -16
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

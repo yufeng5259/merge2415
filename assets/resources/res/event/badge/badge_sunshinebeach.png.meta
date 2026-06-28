@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "f37886d5-3d7b-4b2e-90ac-18372f463558",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 102,
+  "height": 83,
+  "platformSettings": {},
+  "subMetas": {
+    "badge_sunshinebeach": {
+      "ver": "1.0.6",
+      "uuid": "cea88175-bb87-44e1-a290-ff49549dc2e8",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "f37886d5-3d7b-4b2e-90ac-18372f463558",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 1,
+      "width": 99,
+      "height": 81,
+      "rawWidth": 102,
+      "rawHeight": 83,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

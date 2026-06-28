@@ -1,0 +1,67 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "buildstar1",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.8,
+  "sample": 60,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "paths": {
+      "star": {
+        "props": {
+          "y": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 0.8,
+              "value": 400
+            }
+          ]
+        }
+      },
+      "glow dots": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 20,
+              "curve": [
+                0.29999999999999993,
+                -0.00462184873949556,
+                0.9993697478991594,
+                0.6947478991596638
+              ]
+            },
+            {
+              "frame": 0.2833333333333333,
+              "value": 255
+            },
+            {
+              "frame": 0.6166666666666667,
+              "value": 255
+            },
+            {
+              "frame": 0.8,
+              "value": 255
+            }
+          ],
+          "y": [
+            {
+              "frame": 0,
+              "value": 100
+            },
+            {
+              "frame": 0.8,
+              "value": 150
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

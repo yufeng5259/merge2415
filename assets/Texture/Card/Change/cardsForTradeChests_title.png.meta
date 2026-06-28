@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "e74b3803-6f9d-4c84-995c-8668ffedc4f9",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 595,
+  "height": 213,
+  "platformSettings": {},
+  "subMetas": {
+    "cardsForTradeChests_title": {
+      "ver": "1.0.6",
+      "uuid": "751b5d42-2033-4337-9cf5-9124026714d4",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "e74b3803-6f9d-4c84-995c-8668ffedc4f9",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 595,
+      "height": 213,
+      "rawWidth": 595,
+      "rawHeight": 213,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

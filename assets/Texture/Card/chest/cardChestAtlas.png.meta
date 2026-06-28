@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "b71106c2-1e1a-4756-af6b-5708ff44d8b6",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 1024,
+  "platformSettings": {},
+  "subMetas": {
+    "cardChestAtlas": {
+      "ver": "1.0.6",
+      "uuid": "23617a44-7316-435b-832e-8974b3a3eae4",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "b71106c2-1e1a-4756-af6b-5708ff44d8b6",
+      "trimType": "custom",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 256,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 512,
+      "height": 512,
+      "rawWidth": 512,
+      "rawHeight": 1024,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

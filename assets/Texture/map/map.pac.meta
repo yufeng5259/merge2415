@@ -1,0 +1,23 @@
+{
+  "ver": "1.2.5",
+  "uuid": "45eba996-1a91-49ea-b849-d18b77975761",
+  "importer": "auto-atlas",
+  "maxWidth": 1024,
+  "maxHeight": 512,
+  "padding": 2,
+  "compressionLevel": 6,
+  "allowRotation": true,
+  "forceSquared": false,
+  "powerOfTwo": false,
+  "algorithm": "MaxRects",
+  "format": "png",
+  "quality": 80,
+  "contourBleed": false,
+  "paddingBleed": false,
+  "filterUnused": true,
+  "packable": false,
+  "premultiplyAlpha": false,
+  "filterMode": "bilinear",
+  "platformSettings": {},
+  "subMetas": {}
+}

@@ -1,0 +1,25 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "cloudFront",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 90,
+  "sample": 60,
+  "speed": 1,
+  "wrapMode": "2",
+  "curveData": {
+    "props": {
+      "angle": [
+        {
+          "frame": 0,
+          "value": 15
+        },
+        {
+          "frame": 90,
+          "value": 45
+        }
+      ]
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "852ad9d2-a5a4-4a99-8ab5-8fc9fd7bb39e",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 104,
+  "height": 97,
+  "platformSettings": {},
+  "subMetas": {
+    "pet_food": {
+      "ver": "1.0.6",
+      "uuid": "7d9b6187-36e8-4fbe-9850-c13edfb55287",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "852ad9d2-a5a4-4a99-8ab5-8fc9fd7bb39e",
+      "trimType": "custom",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 103,
+      "height": 97,
+      "rawWidth": 104,
+      "rawHeight": 97,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

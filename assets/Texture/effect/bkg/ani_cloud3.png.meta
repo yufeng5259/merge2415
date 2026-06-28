@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "51f83e1a-4dd1-400f-bb34-0dee0ec3356e",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 567,
+  "height": 101,
+  "platformSettings": {},
+  "subMetas": {
+    "ani_cloud3": {
+      "ver": "1.0.6",
+      "uuid": "618fbd55-c706-438d-80c8-17995ce7dd34",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "51f83e1a-4dd1-400f-bb34-0dee0ec3356e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 3.5,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 567,
+      "height": 94,
+      "rawWidth": 567,
+      "rawHeight": 101,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

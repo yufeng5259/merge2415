@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "90f41e49-25e2-401d-9ef0-42b94968ab9a",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 380,
+  "height": 33,
+  "platformSettings": {},
+  "subMetas": {
+    "slot-skin-spinsBar": {
+      "ver": "1.0.6",
+      "uuid": "5b2ba24f-5165-4fae-b3d9-d22d4f23f99a",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "90f41e49-25e2-401d-9ef0-42b94968ab9a",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 380,
+      "height": 33,
+      "rawWidth": 380,
+      "rawHeight": 33,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

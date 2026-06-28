@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "3a8d3aa3-f568-4286-83aa-8dfdcab425da",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 240,
+  "height": 300,
+  "platformSettings": {},
+  "subMetas": {
+    "town1_3z": {
+      "ver": "1.0.6",
+      "uuid": "487f3871-0179-4a98-94f7-c87b8181a940",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "3a8d3aa3-f568-4286-83aa-8dfdcab425da",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -1.5,
+      "offsetY": -30.5,
+      "trimX": 31,
+      "trimY": 103,
+      "width": 175,
+      "height": 155,
+      "rawWidth": 240,
+      "rawHeight": 300,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

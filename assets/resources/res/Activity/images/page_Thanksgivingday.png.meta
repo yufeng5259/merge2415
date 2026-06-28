@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "b5441ad2-ca9b-4ab7-8cc2-a41e0eebefa7",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 640,
+  "height": 1028,
+  "platformSettings": {},
+  "subMetas": {
+    "page_Thanksgivingday": {
+      "ver": "1.0.6",
+      "uuid": "02711053-d123-4045-bef0-4fbb1d72b108",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "b5441ad2-ca9b-4ab7-8cc2-a41e0eebefa7",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 640,
+      "height": 1028,
+      "rawWidth": 640,
+      "rawHeight": 1028,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "48b2db33-ca11-477c-9c5f-5ea9b750369d",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 115,
+  "height": 110,
+  "platformSettings": {},
+  "subMetas": {
+    "sale_badge_womensday2": {
+      "ver": "1.0.6",
+      "uuid": "1c1de6a7-24eb-487f-ae08-1534953ed956",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "48b2db33-ca11-477c-9c5f-5ea9b750369d",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -1,
+      "trimX": 1,
+      "trimY": 2,
+      "width": 113,
+      "height": 108,
+      "rawWidth": 115,
+      "rawHeight": 110,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

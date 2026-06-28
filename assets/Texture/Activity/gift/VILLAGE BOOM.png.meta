@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "d4f5092d-2234-4bf3-a00c-d48f6eff18c6",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 120,
+  "height": 110,
+  "platformSettings": {},
+  "subMetas": {
+    "VILLAGE BOOM": {
+      "ver": "1.0.6",
+      "uuid": "408d5143-8ef5-4beb-9491-9fb40aa85670",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "d4f5092d-2234-4bf3-a00c-d48f6eff18c6",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": -12.5,
+      "trimX": 0,
+      "trimY": 26,
+      "width": 119,
+      "height": 83,
+      "rawWidth": 120,
+      "rawHeight": 110,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "d49d8887-bfa4-45fa-8ff5-59509e689709",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 424,
+  "height": 76,
+  "platformSettings": {},
+  "subMetas": {
+    "apple-id-black-yes": {
+      "ver": "1.0.6",
+      "uuid": "181f9d0d-b51c-4e69-ad5e-f657bc762b06",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "d49d8887-bfa4-45fa-8ff5-59509e689709",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 424,
+      "height": 76,
+      "rawWidth": 424,
+      "rawHeight": 76,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

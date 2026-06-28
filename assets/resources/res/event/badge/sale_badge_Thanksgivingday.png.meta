@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "1c4efd79-2034-4567-bf1f-5d78cc2981cc",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 126,
+  "height": 108,
+  "platformSettings": {},
+  "subMetas": {
+    "sale_badge_Thanksgivingday": {
+      "ver": "1.0.6",
+      "uuid": "f22aaba1-d0c3-4475-9d7b-5bad112a9d16",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "1c4efd79-2034-4567-bf1f-5d78cc2981cc",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 1,
+      "trimY": 1,
+      "width": 124,
+      "height": 106,
+      "rawWidth": 126,
+      "rawHeight": 108,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

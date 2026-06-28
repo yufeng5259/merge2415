@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "10ed2775-49e6-4f9f-b3fc-4923c1b34358",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 120,
+  "height": 110,
+  "platformSettings": {},
+  "subMetas": {
+    "sale_badge_merryxmas2": {
+      "ver": "1.0.6",
+      "uuid": "32e6cc0d-1d83-479e-82cc-4e520176c53e",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "10ed2775-49e6-4f9f-b3fc-4923c1b34358",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 2,
+      "offsetY": -9.5,
+      "trimX": 10,
+      "trimY": 20,
+      "width": 104,
+      "height": 89,
+      "rawWidth": 120,
+      "rawHeight": 110,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

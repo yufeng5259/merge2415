@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "715e0ce9-d7bd-488f-aa42-84578739be82",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 120,
+  "height": 160,
+  "platformSettings": {},
+  "subMetas": {
+    "Slot-Icon_Gold sack-blur": {
+      "ver": "1.0.6",
+      "uuid": "8a1dddae-3ec0-4ebb-b57f-18fb56a1dc4d",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "715e0ce9-d7bd-488f-aa42-84578739be82",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": -1.5,
+      "trimX": 9,
+      "trimY": 10,
+      "width": 101,
+      "height": 143,
+      "rawWidth": 120,
+      "rawHeight": 160,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

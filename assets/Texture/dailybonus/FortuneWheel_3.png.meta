@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "fccfca99-5bd4-4580-845f-de900b837bf9",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 68,
+  "height": 47,
+  "platformSettings": {},
+  "subMetas": {
+    "FortuneWheel_3": {
+      "ver": "1.0.6",
+      "uuid": "64998847-7377-4409-9f50-80aafd1fb8e1",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "fccfca99-5bd4-4580-845f-de900b837bf9",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0.5,
+      "trimX": 1,
+      "trimY": 0,
+      "width": 66,
+      "height": 46,
+      "rawWidth": 68,
+      "rawHeight": 47,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

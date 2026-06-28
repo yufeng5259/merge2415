@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "42a98f79-60bb-4ff0-baf7-8f081e802997",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 135,
+  "height": 100,
+  "platformSettings": {},
+  "subMetas": {
+    "congrats_mail": {
+      "ver": "1.0.6",
+      "uuid": "f1c8567e-01d3-4ae1-b4be-4e056ffc807a",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "42a98f79-60bb-4ff0-baf7-8f081e802997",
+      "trimType": "custom",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 135,
+      "height": 100,
+      "rawWidth": 135,
+      "rawHeight": 100,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

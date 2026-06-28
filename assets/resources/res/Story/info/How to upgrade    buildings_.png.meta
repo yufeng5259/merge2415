@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "211b6c19-818e-49a5-912e-0ead3a604b2c",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 418,
+  "height": 163,
+  "platformSettings": {},
+  "subMetas": {
+    "How to upgrade    buildings_": {
+      "ver": "1.0.6",
+      "uuid": "1a766616-b3f8-451a-9f08-41ea23210631",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "211b6c19-818e-49a5-912e-0ead3a604b2c",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 418,
+      "height": 163,
+      "rawWidth": 418,
+      "rawHeight": 163,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

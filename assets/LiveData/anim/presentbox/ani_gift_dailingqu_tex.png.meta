@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "c54d754a-7194-4c5d-88a5-5b0b71577bdd",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 256,
+  "height": 256,
+  "platformSettings": {},
+  "subMetas": {
+    "ani_gift_dailingqu_tex": {
+      "ver": "1.0.6",
+      "uuid": "4f649cf6-6ee4-4675-9cb0-7a1e187afcfb",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "c54d754a-7194-4c5d-88a5-5b0b71577bdd",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -27,
+      "offsetY": 43,
+      "trimX": 1,
+      "trimY": 1,
+      "width": 200,
+      "height": 168,
+      "rawWidth": 256,
+      "rawHeight": 256,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

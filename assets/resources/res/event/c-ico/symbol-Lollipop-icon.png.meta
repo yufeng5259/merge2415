@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "2681fdaa-4719-437a-8571-54a01dc53f91",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 425,
+  "height": 189,
+  "platformSettings": {},
+  "subMetas": {
+    "symbol-Lollipop-icon": {
+      "ver": "1.0.6",
+      "uuid": "8b7b5ff5-ece0-498e-9efc-917cd65a5160",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "2681fdaa-4719-437a-8571-54a01dc53f91",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 425,
+      "height": 189,
+      "rawWidth": 425,
+      "rawHeight": 189,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

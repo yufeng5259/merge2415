@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "bed65df6-ed02-40f7-afb5-edb8f3bb5f98",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 601,
+  "height": 323,
+  "platformSettings": {},
+  "subMetas": {
+    "cardsForChests_title": {
+      "ver": "1.0.6",
+      "uuid": "3befcbc9-8427-4342-9f25-a21558a60dbe",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "bed65df6-ed02-40f7-afb5-edb8f3bb5f98",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 601,
+      "height": 323,
+      "rawWidth": 601,
+      "rawHeight": 323,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

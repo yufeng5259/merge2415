@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "cf410d1b-5f45-4829-b5cb-63be6c28ed97",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 75,
+  "height": 75,
+  "platformSettings": {},
+  "subMetas": {
+    "news_steal_icon": {
+      "ver": "1.0.6",
+      "uuid": "35ce8f72-a5fc-4590-bdbe-7c232d1ce520",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "cf410d1b-5f45-4829-b5cb-63be6c28ed97",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 2.5,
+      "offsetY": -0.5,
+      "trimX": 11,
+      "trimY": 5,
+      "width": 58,
+      "height": 66,
+      "rawWidth": 75,
+      "rawHeight": 75,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "ver": "1.3.2",
+  "uuid": "829f6058-c543-4689-ab46-dde956a8ae0b",
+  "importer": "prefab",
+  "optimizationPolicy": "SINGLE_INSTANCE",
+  "asyncLoadAssets": true,
+  "readonly": false,
+  "subMetas": {}
+}

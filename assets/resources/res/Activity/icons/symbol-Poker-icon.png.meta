@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "ef391301-94da-4c88-aaf7-a4cd444c638c",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 432,
+  "height": 191,
+  "platformSettings": {},
+  "subMetas": {
+    "symbol-Poker-icon": {
+      "ver": "1.0.6",
+      "uuid": "aed4e524-f990-4e2b-9297-792406f06629",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "ef391301-94da-4c88-aaf7-a4cd444c638c",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 432,
+      "height": 191,
+      "rawWidth": 432,
+      "rawHeight": 191,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

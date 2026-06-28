@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "2d6d1ef9-2bb4-49d4-892a-7f168b60ea5e",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 120,
+  "height": 110,
+  "platformSettings": {},
+  "subMetas": {
+    "badge_earthDay2": {
+      "ver": "1.0.6",
+      "uuid": "b1639a80-65b2-438e-97e3-36ad35911d4e",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "2d6d1ef9-2bb4-49d4-892a-7f168b60ea5e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 1,
+      "offsetY": -11.5,
+      "trimX": 12,
+      "trimY": 23,
+      "width": 98,
+      "height": 87,
+      "rawWidth": 120,
+      "rawHeight": 110,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}
